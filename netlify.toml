@@ -118,6 +118,12 @@
   force = true
 
 [[redirects]]
+  from = "/guides/buyers-guide.html"
+  to = "/guides/buyers-guide"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/newsletter.html"
   to = "/newsletter"
   status = 301

@@ -26,6 +26,11 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://isellvegasrealestate.com/guides/buyers-guide</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://isellvegasrealestate.com/newsletter</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

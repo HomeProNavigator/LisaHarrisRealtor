@@ -1,5 +1,5 @@
 /* ============================================================
-   LISA HARRIS REAL ESTATE — Las Vegas / Henderson
+   LISA HARRIS REAL ESTATE: Las Vegas / Henderson
    Premium Luxury Night Design System
    ============================================================ */
 
@@ -153,8 +153,7 @@ h3 { font-size: clamp(1.35rem, 2.5vw, 1.75rem); }
   transition: color 0.25s;
 }
 
-.nav-links a:hover,
-.nav-links a.active { color: var(--text); }
+.nav-links a:hover. nav-links a.active { color: var(--text); }
 
 .nav-cta {
   display: inline-flex;
@@ -406,9 +405,7 @@ h3 { font-size: clamp(1.35rem, 2.5vw, 1.75rem); }
   color: var(--text-muted);
   margin-bottom: 0.4rem;
 }
-.form-group input,
-.form-group select,
-.form-group textarea {
+.form-group input. form-group select. form-group textarea {
   width: 100%;
   padding: 0.85rem 1rem;
   background: var(--bg);
@@ -418,9 +415,7 @@ h3 { font-size: clamp(1.35rem, 2.5vw, 1.75rem); }
   font-size: 1rem;
   transition: border-color 0.25s;
 }
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
+.form-group input:focus. form-group select:focus. form-group textarea:focus {
   outline: none;
   border-color: var(--neon);
 }
@@ -528,7 +523,7 @@ h3 { font-size: clamp(1.35rem, 2.5vw, 1.75rem); }
   margin-bottom: 0.75rem;
 }
 
-/* IDX page specific — mobile + desktop optimized */
+/* IDX page specific: mobile + desktop optimized */
 .search-page {
   padding-top: var(--header-h);
   min-height: 100vh;
@@ -719,8 +714,7 @@ h3 { font-size: clamp(1.35rem, 2.5vw, 1.75rem); }
 }
 
 @media (max-width: 768px) {
-  .contact-layout,
-  .form-row {
+  .contact-layout. form-row {
     grid-template-columns: 1fr;
   }
 }
@@ -913,8 +907,7 @@ body.newsletter-page .inbox-cta { display: none; }
   align-items: center;
   gap: 0.45rem;
 }
-.mag-controls button,
-.mag-controls .mag-count {
+.mag-controls button. mag-controls .mag-count {
   font-size: 0.9rem;
   color: var(--text);
   border: 1px solid var(--border);
@@ -999,8 +992,7 @@ body.newsletter-page .mag-spread.pair img {
 .mag-nav.prev { left: 0.75rem; }
 .mag-nav.next { right: 0.75rem; }
 
-.mag-shell:fullscreen,
-.mag-shell:-webkit-full-screen {
+.mag-shell:fullscreen. mag-shell:-webkit-full-screen {
   top: 0;
   background: #000;
 }

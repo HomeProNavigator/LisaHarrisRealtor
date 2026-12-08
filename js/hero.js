@@ -1,5 +1,5 @@
 /**
- * Cinematic Las Vegas Night Hero — Three.js
+ * Cinematic Las Vegas Night Hero: Three.js
  * Neon glow, dense particles, subtle camera drift + mouse parallax
  * Designed to feel like the Strip at night
  */

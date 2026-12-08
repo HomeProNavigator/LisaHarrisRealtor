@@ -1,5 +1,5 @@
 /**
- * Global site behaviors — navigation, sticky header, mobile menu
+ * Global site behaviors, navigation, sticky header, mobile menu
  */
 (function () {
   // Sticky header shadow on scroll

@@ -1,5 +1,5 @@
 /**
- * Lisa Harris — The Insider magazine reader
+ * Lisa Harris: The Insider magazine reader
  * Add a month: push another object onto ISSUES with a pages[] of hosted JPGs.
  */
 (function () {
@@ -62,7 +62,7 @@
     shown.forEach(function (i) {
       var img = document.createElement("img");
       img.src = pages[i];
-      img.alt = issue.label + " — page " + (i + 1);
+      img.alt = issue.label + ", page " + (i + 1);
       img.draggable = false;
       wrap.appendChild(img);
     });
@@ -72,7 +72,7 @@
     var lastShown = shown[shown.length - 1];
     if (count) {
       count.textContent = shown.length === 2
-        ? (shown[0] + 1) + "–" + (shown[1] + 1) + " / " + pages.length
+        ? (shown[0] + 1) + "-" + (shown[1] + 1) + " / " + pages.length
         : (shown[0] + 1) + " / " + pages.length;
     }
 

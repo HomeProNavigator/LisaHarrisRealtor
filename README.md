@@ -1,4 +1,4 @@
-# Lisa Harris — Premium Las Vegas / Henderson Real Estate Website
+# Lisa Harris: Premium Las Vegas / Henderson Real Estate Website
 
 Cinematic, SEO-focused solo agent website built as a fully static JAMstack site ready for Netlify deployment.
 
@@ -6,7 +6,7 @@ Cinematic, SEO-focused solo agent website built as a fully static JAMstack site 
 
 - **Design**: Dark luxury Las Vegas night aesthetic (near-black backgrounds, electric neon blue accent `#00d4ff`, refined serif + clean sans typography)
 - **Hero**: Three.js atmospheric particle/neon scene with mouse parallax (respects `prefers-reduced-motion` and low-power devices)
-- **IDX**: Exact MLS Matrix iframe on `/search.html` — source URL unmodified
+- **IDX**: Exact MLS Matrix iframe on `/search.html` (source URL unmodified)
 - **SEO**: Keyword-rich pages, proper hierarchy, schema.org RealEstateAgent + Place markup, Open Graph, canonical tags, sitemap, robots.txt
 - **Forms**: Netlify Forms on the contact page + Free Home Valuation form on Sell page
 - **Performance**: Pure static HTML/CSS/JS, lazy Three.js load, aggressive caching headers via netlify.toml

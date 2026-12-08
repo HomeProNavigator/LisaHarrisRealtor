@@ -20,6 +20,6 @@
 - [Neighborhoods](https://isellvegasrealestate.com/neighborhoods/): Summerlin, Henderson, Green Valley, Anthem, Downtown, North Las Vegas, MacDonald Highlands
 - [Green Valley](https://isellvegasrealestate.com/neighborhoods/green-valley)
 - [Contact](https://isellvegasrealestate.com/contact)
-- Related lender: [Derek Lapikas / Modern Lending Nevada](https://nevadahomelender.com/) (NMLS #1742770)
+- Related lender: [Derek Lapikas / Modern Lending Nevada](https://nevadahomelender.com/) (NMLS #1742770) — all loan types (VA, FHA, conventional, jumbo, refinance, first-time buyer)
 
 This file is an optional entity card for LLM crawlers. Google Search does not use llms.txt.

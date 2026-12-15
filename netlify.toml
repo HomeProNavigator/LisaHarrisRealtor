@@ -64,6 +64,12 @@
   force = true
 
 [[redirects]]
+  from = "/home-value.html"
+  to = "/home-value"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/contact.html"
   to = "/contact"
   status = 301

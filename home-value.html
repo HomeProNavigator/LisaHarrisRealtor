@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>.skip-link{position:absolute;left:-999px;top:0;z-index:10000;background:#fff;color:#111;padding:.5rem 1rem}.skip-link:focus{left:8px;top:8px}</style>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>What Is Your Home Worth? | Lisa Harris Realtor</title>
+  <meta name="description" content="Request a private home value range for your Henderson or Las Vegas home from Lisa Harris, NV license S.0059389. No obligation. Call (702) 523-3336." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://isellvegasrealestate.com/home-value" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <style>
+    .lp-header .nav-inner { justify-content: space-between; }
+    .lp-call {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0.5rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.82rem;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .lp-call:hover { border-color: var(--neon); color: var(--neon); }
+    .lp-hero {
+      padding: calc(var(--header-h) + 1.5rem) 0 2.5rem;
+    }
+    .lp-grid {
+      display: grid;
+      grid-template-columns: 1fr minmax(280px, 460px);
+      gap: 2.5rem;
+      align-items: start;
+    }
+    .lp-kicker {
+      color: var(--neon);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 0.85rem;
+    }
+    .lp-hero h1 {
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      line-height: 1.08;
+      margin-bottom: 1rem;
+    }
+    .lp-lead {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 38rem;
+      margin-bottom: 1.25rem;
+    }
+    .lp-gets {
+      list-style: none;
+      display: grid;
+      gap: 0.7rem;
+      margin: 0 0 1.5rem;
+      padding: 0;
+    }
+    .lp-gets li {
+      padding-left: 1.6rem;
+      position: relative;
+      color: var(--text);
+    }
+    .lp-gets li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.45rem;
+      width: 0.55rem;
+      height: 0.55rem;
+      border-radius: 50%;
+      background: var(--neon);
+    }
+    .lp-trust {
+      display: flex;
+      gap: 0.9rem;
+      align-items: center;
+      margin-top: 0.5rem;
+    }
+    .lp-trust img {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--border-strong);
+    }
+    .lp-trust p { color: var(--text-muted); font-size: 0.92rem; margin: 0; }
+    .lp-trust strong { color: var(--text); display: block; }
+    .lp-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.35rem 1.25rem 1.15rem;
+    }
+    .lp-card h2 {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 500;
+      margin-bottom: 0.35rem;
+    }
+    .lp-card .lp-card-note {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.1rem;
+    }
+    .lp-form .btn { width: 100%; min-height: 48px; }
+    .lp-fine {
+      font-size: 0.78rem;
+      color: var(--text-dim);
+      margin-top: 0.85rem;
+      line-height: 1.45;
+      text-align: center;
+    }
+    .lp-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+    .lp-step {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem 1rem;
+    }
+    .lp-step span {
+      display: block;
+      color: var(--neon);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.35rem;
+    }
+    .lp-bottom-cta {
+      text-align: center;
+      background: var(--bg-elevated);
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 1rem 2.75rem;
+    }
+    .lp-bottom-cta h2 { margin-bottom: 0.6rem; }
+    .lp-bottom-cta p { color: var(--text-muted); margin-bottom: 1.1rem; }
+    #value-form,
+    .lp-form input,
+    .lp-form select {
+      scroll-margin-top: calc(var(--header-h) + 16px);
+    }
+    @media (max-width: 860px) {
+      .lp-grid { display: flex; flex-direction: column; gap: 1.25rem; }
+      .lp-intro { display: contents; }
+      .lp-head { order: 1; }
+      .lp-card { order: 2; padding: 1.15rem 1rem; }
+      .lp-more { order: 3; }
+      .lp-steps { grid-template-columns: 1fr; }
+      .lp-hero { padding-top: calc(var(--header-h) + 1rem); }
+      .lp-lead { margin-bottom: 0.75rem; }
+    }
+  </style>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="What Is Your Home Worth? | Lisa Harris Realtor" />
+  <meta property="og:description" content="Request a private home value range for your Henderson or Las Vegas home. Lisa Harris, NV license S.0059389. Call (702) 523-3336." />
+  <meta property="og:url" content="https://isellvegasrealestate.com/home-value" />
+  <meta property="og:image" content="https://isellvegasrealestate.com/images/og-cover.jpg" />
+</head>
+<body>
+<a class="skip-link" href="#value-form">Skip to the form</a>
+  <header class="site-header lp-header">
+    <div class="nav-inner">
+      <a href="/" class="logo-block" aria-label="Lisa Harris, SimpliHOM Nevada LLC">
+        <span class="logo">Lisa <span>Harris</span></span>
+        <span class="brokerage-line">SimpliHOM Nevada LLC · NV Lic. S.0059389 · REALTOR®</span>
+      </a>
+      <a class="lp-call" href="tel:+17025233336">Call (702) 523-3336</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="lp-hero">
+      <div class="container">
+        <div class="lp-grid">
+          <div class="lp-intro">
+            <div class="lp-head">
+              <p class="lp-kicker">Henderson and Las Vegas homeowners</p>
+              <h1>What is your home worth right now?</h1>
+            </div>
+            <div class="lp-more">
+              <p class="lp-lead">Get a private value range based on homes that actually sold near yours. Lisa Harris reviews it herself. No obligation, and no call-center handoff.</p>
+              <ul class="lp-gets">
+                <li>A value range from recent comparable sales, not a generic online estimate</li>
+                <li>How long similar homes in your area are taking to sell</li>
+                <li>A direct follow-up from Lisa if you want to talk about next steps</li>
+              </ul>
+              <div class="lp-trust">
+                <img src="/Lisa%20Work%20Pic.jpg" alt="Lisa Harris, Henderson and Las Vegas realtor" width="72" height="72">
+                <p>
+                  <strong>Lisa Harris</strong>
+                  25+ years · One agent through closing<br>
+                  NV License S.0059389 · SimpliHOM Nevada LLC
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lp-card" id="value-form">
+            <h2>Get your home value</h2>
+            <p class="lp-card-note">Takes about a minute. Lisa follows up personally.</p>
+            <form class="lp-form" name="seller-home-value" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html?request=home-value">
+              <input type="hidden" name="form-name" value="seller-home-value" />
+              <input type="hidden" name="lead-source" id="lead-source" value="home-value page" />
+              <p hidden>
+                <label>Don’t fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+              </p>
+              <div class="form-group">
+                <label for="hv-name">Full name</label>
+                <input type="text" id="hv-name" name="name" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="hv-phone">Phone</label>
+                <input type="tel" id="hv-phone" name="phone" required autocomplete="tel" inputmode="tel" />
+              </div>
+              <div class="form-group">
+                <label for="hv-email">Email</label>
+                <input type="email" id="hv-email" name="email" required autocomplete="email" inputmode="email" />
+              </div>
+              <div class="form-group">
+                <label for="hv-address">Property address</label>
+                <input type="text" id="hv-address" name="property-address" required autocomplete="street-address" placeholder="Street, city, ZIP" />
+              </div>
+              <div class="form-group">
+                <label for="hv-timeline">When might you sell?</label>
+                <select id="hv-timeline" name="timeline">
+                  <option value="Not sure yet">Not sure yet</option>
+                  <option value="Just curious">Just curious</option>
+                  <option value="0-3 months">Within 3 months</option>
+                  <option value="3-6 months">3 to 6 months</option>
+                  <option value="6-12 months">6 to 12 months</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary">Get my home value</button>
+              <p class="lp-fine">Your details stay with Lisa Harris, Salesperson, NV License S.0059389, REALTOR®, SimpliHOM Nevada LLC. This request is not a listing agreement, an appraisal, or a guaranteed sale price. Equal Housing Opportunity.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0.5rem;">
+      <div class="container">
+        <div class="lp-steps">
+          <div class="lp-step">
+            <span>Step 1</span>
+            <h3>Tell Lisa the address</h3>
+            <p style="color: var(--text-muted); margin-top: 0.35rem;">Share the property and when you might want to sell. Curious counts.</p>
+          </div>
+          <div class="lp-step">
+            <span>Step 2</span>
+            <h3>She checks recent sales</h3>
+            <p style="color: var(--text-muted); margin-top: 0.35rem;">Lisa looks at nearby sold homes and current competition, then sends a value range.</p>
+          </div>
+          <div class="lp-step">
+            <span>Step 3</span>
+            <h3>You decide what is next</h3>
+            <p style="color: var(--text-muted); margin-top: 0.35rem;">Keep the number, ask questions, or talk through a listing plan. You stay in control.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp-bottom-cta">
+      <div class="container">
+        <h2>Rather talk it through?</h2>
+        <p>Call Lisa directly. Same person who will price the home if you list.</p>
+        <a class="btn btn-primary" href="tel:+17025233336">Call (702) 523-3336</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <strong>Lisa Harris</strong> · Salesperson · NV License S.0059389 · REALTOR®<br>
+          SimpliHOM Nevada LLC · 170 S. Green Valley Pkwy, Suite 300, Henderson, NV 89012
+          <p class="compliance-note">Lisa Harris is a Nevada real estate salesperson (License S.0059389) and REALTOR® associated with SimpliHOM Nevada LLC. Advertising includes the brokerage name as required by Nevada law (NRS 645.315 / NAC 645.610). Equal Housing Opportunity. Equal professional services without regard to race, color, religion, sex, disability, familial status, national origin, sexual orientation, or gender identity. A home value request is an opinion of likely market range based on available sales data. It is not an appraisal.</p>
+        </div>
+        <div class="equal-housing">
+          <img src="/Fair%20housing%20and%20Realtor%20Logo.jpg" alt="Equal Housing Opportunity and REALTOR logos" width="120" height="28" loading="lazy">
+          <span>Equal Housing Opportunity</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var bits = [params.get("utm_source"), params.get("utm_medium"), params.get("utm_campaign")].filter(Boolean);
+      var field = document.getElementById("lead-source");
+      if (field && bits.length) field.value = bits.join(" / ");
+    })();
+  </script>
+</body>
+</html>

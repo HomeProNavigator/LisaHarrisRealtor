@@ -24,9 +24,19 @@
   </header>
   <main id="main" style="padding-top: calc(var(--header-h) + 6rem); text-align: center;">
     <div class="container">
-      <h1>Thank you</h1>
-      <p class="lead" style="margin: 1.5rem auto;">Your message has been received. I will respond personally as soon as possible.</p>
-      <a href="/" class="btn btn-primary">Return Home</a>
+      <h1 id="thanks-title">Thank you</h1>
+      <p class="lead" id="thanks-lead" style="margin: 1.5rem auto;">Your message has been received. I will respond personally as soon as possible.</p>
+      <p style="margin-bottom: 1.25rem;"><a id="thanks-call" class="btn btn-primary" href="tel:+17025233336">Call (702) 523-3336</a></p>
+      <a href="/" class="btn btn-secondary">Return Home</a>
+      <script>
+        (function () {
+          if (new URLSearchParams(window.location.search).get("request") !== "home-value") return;
+          var title = document.getElementById("thanks-title");
+          var lead = document.getElementById("thanks-lead");
+          if (title) title.textContent = "Request received";
+          if (lead) lead.textContent = "Lisa will look at recent sales near your home and follow up personally. If you would rather talk now, call (702) 523-3336.";
+        })();
+      </script>
     </div>
   </main>
   <footer class="site-footer">

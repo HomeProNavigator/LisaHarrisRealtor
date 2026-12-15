@@ -214,11 +214,11 @@
           <div class="lp-card" id="value-form">
             <h2>Get your home value</h2>
             <p class="lp-card-note">Takes about a minute. Lisa follows up personally.</p>
-            <form class="lp-form" name="seller-home-value" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html?request=home-value">
+            <form class="lp-form" name="seller-home-value" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/home-value-thanks">
               <input type="hidden" name="form-name" value="seller-home-value" />
               <input type="hidden" name="lead-source" id="lead-source" value="home-value page" />
-              <p hidden>
-                <label>Don’t fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+              <p style="display: none;">
+                <label>Leave this field empty: <input name="bot-field" /></label>
               </p>
               <div class="form-group">
                 <label for="hv-name">Full name</label>
